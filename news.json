@@ -1,61 +1,325 @@
 {
- "updated": "2026-12-27 09:58 UTC",
- "count": 104,
+ "updated": "2026-12-28 11:02 UTC",
+ "count": 103,
  "errors": [],
  "translated": {
-  "new": 33,
-  "chars": 2530,
+  "new": 49,
+  "chars": 3618,
   "stopped": "",
   "mode": "anonymous"
  },
  "items": [
   {
-   "cat": "항만·물류",
-   "title": "Strait of Hormuz shipping disruptions pressure Iranian pistachio export logistics",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOcGxrYllFS2xDTDBkYzlkUXN4UTUyVVJJclplVV9xbnhLcXQ5V2xWOV9RZFpjSHZJbkpBMVVNSGxjWVVoa21vVWMwYUd2VHBYdnduU2NOc2ZqZU1ocVJuUnhQOUQ0YUdidm9zd3k2dmtpSVlGdTQxV1A1N0VmOEJYdTdzOF9qYzhlWjJqSHNJQzQwZ2Y3U1FqTW0zNEQ4aVJNb1d2akNwTUh6QXFNRWdNMGVGUQ?oc=5",
-   "date": "2026-12-27",
-   "source": "CMB News",
-   "title_ko": "호르무즈 해협의 해상 운송 차질로 인한 이란 피스타치오 수출 물류에 대한 압박"
+   "cat": "관세·통관",
+   "title": "Iraqi customs revenues reach $2.9 billion in 2026: Customs chief",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxON01XdHVWdXE2d2VDWDJGejBnUWNVby1YWDBJX1RERlV1M1pGOVlNVzVlU3M1c0Q0c3Vvc001bU44NjBPajJ2c3l5NUpJMXVLUEVpSmkxX3hrY1Z0cFlPd2MxeEgyRE8wdVZTNF90bTRHMFNyVFN4OEN5OTZWekNiQVFNLWNSWVRhdDJ1bjg2eDBGdDJ4NmJlcVhSSlJvLTM5RHowUzE4VFpVWVZIRkVnSVlxSmVpQWs?oc=5",
+   "date": "2026-12-28",
+   "source": "Rudaw",
+   "title_ko": "이라크 세관 수입, 2026년 29억 달러에 달할 전망: 세관장"
   },
   {
    "cat": "항만·물류",
-   "title": "Iranian Army Says Two Tankers Hit Mines, Catch Fire Near Hormuz: 6 outlets compared",
-   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPUXZLVl9lYzkwQVJBdkFaeDVaQXRiajFUQUhvRmY5ck9sWjVra3hxV0tldVlTazhid0d4Y3N0SzBBdlpSelBBWnJiekNuOVJfQXlza1ZkR2Z5ZmxZd3Z3alZCT3p6WTUzRnpDR29zZFU3bXNmQnlfTHFXR0RaOHoyT1Q0Yl9kV01KNTZUYmxMQUppREpZRk1VY0Q5eHI2NVZTTTRMTUtPTTY3WGlyTjAxZ0k5MkxzdUdZQ1VGZTJ4dWI0VHY4NE5VWHgtQ1A0cVROMmc?oc=5",
-   "date": "2026-12-27",
-   "source": "NewsCord",
-   "title_ko": "이란 육군, 유조선 2척이 기뢰에 맞아 호르무즈 인근에서 화재 발생했다고 밝혀: 6개 매체 비교"
+   "title": "Strait of Hormuz: Iran Claims Three More Tankers Caught Fire After Hitting Naval Mines",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNRzRmRWRUSnFMQWltNHFzd21PamVpWkJEOFlQX0c3OGs4V1k5b084OUk1bHRDT0FBaGVYZWdrTV8yZ09XY0NsdXp3a2pUY2lsOHVOZXFqN21Tc3dmQnJsNk51TVdVWXVCcTRQSmJCTU4ydVlURk44dUpYVzM2RklfSVZLdjBpOWI4TXUtdXFCd2tWSHY3aWZEYlBsb29NVXVOMXNraTdJNUZFajMwdVhOX2J2dzFLQzZCdEI0?oc=5",
+   "date": "2026-12-28",
+   "source": "Open Magazine",
+   "title_ko": "호르무즈 해협: 이란, 해군 기뢰에 부딪힌 유조선 3척이 추가로 화재 발생했다고 주장"
   },
   {
    "cat": "항만·물류",
-   "title": "Strait of Hormuz Latest News: Iran Claims More Tankers Hit Mines as Shipping Stays Far Below Normal Levels",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPVlRRZXZhdVhqdW9WNHJfRnA2REY1UWpMRG00UlhPY0VWSmZBYlRmR1NxRDdpUGk1akZkM3JDRzB4WGtPRmRhOEJGSXVWRHd0OU90QURWRHMyelhrUWNjMncyVzg0NUlsS1B4Sm5lUmphWnRNMzFFMk5qMGlua0hRRnktdktkVnhiRmkxVm5POWx0eVFjdFE?oc=5",
-   "date": "2026-12-27",
-   "source": "International Business Times Australia",
-   "title_ko": "호르무즈 해협 관련 최신 뉴스: 이란, 유조선이 기뢰에 더 많이 부딪혔다고 주장하는 가운데 선박 운항은 정상 수준을 훨씬 밑돌고 있음"
+   "title": "Tanker Struck by Unknown Projectile While Transiting Strait of Hormuz: UKMTO",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOZGI2bG4tWElPZ0RXVzR4eGpHUFZIOG96LWhEZnNQSl9iUGkwSUhvZU1rejVaSVJSbG5YSFRwVFJmMUxkM0tyclV0Si0wNk5EaTFRdHFtRnl4VnlDMFR6OTZwNlJEVC1oZV8tLWphTktyRW5SMjkycW1iVU5yRUE1T05LSmpReHlUcTZYbENLcHdfMGhxYWREOWV6dVBleVpKSEZWNENCMHJPOWFsWHRlNW41RWxFRzM2YVE?oc=5",
+   "date": "2026-12-28",
+   "source": "Ship & Bunker",
+   "title_ko": "호르무즈 해협을 통과하던 유조선이 정체불명의 발사체에 피격: 영국해사무역기구(UKMTO)"
   },
   {
    "cat": "항만·물류",
-   "title": "Hormuz mines: Iran claims more tankers hit, with no independent confirmation",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9FVmdoOENsazROQ2hKbVBvdkJjX3lkam5jVmNOM1BOMFRuX3NVV09jUlNZVlgxWUhnYnphalFSMlVkbW9tN0FneUxsODhDVGRkTWhTYnBlMnhHT0JoVi03S09JR1ZKOUhRMEk0ajlGSjJJV1FZOTQ3MzZNWQ?oc=5",
-   "date": "2026-12-27",
-   "source": "Oil & Gas Middle East",
-   "title_ko": "호르무즈 해협 기뢰: 이란, 더 많은 유조선이 피격당했다고 주장하나 독립적인 확인은 불가능"
+   "title": "Tanker struck in Strait of Hormuz in latest round of attacks",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQaG5WckpDcFlfSlFjODF3dU9XMXJsUUVseTdzaHh0SkdqY3M4b05WdjZZRjF4QWpjRlVxa3JGLWlYWTVucTdIT3lqVU5RVmJPR0hBYlREcFFqT245T21KVHBGUkItYW1CUEJNOWFGMTFjc2lFa0ZvOG1lMXkxQ2wwTFREYW53Nms4b3BxLVgtTDFWQXlDb0FHVDV4SnRNbzJQdERfZ3hR?oc=5",
+   "date": "2026-12-28",
+   "source": "Quantum Commodity Intelligence",
+   "title_ko": "최근 공격 사태에서 호르무즈 해협에서 유조선 피격"
   },
   {
    "cat": "항만·물류",
-   "title": "Naval Mines, Tanker Fires': Iran Says Two More Ships Hit Naval Mines In Hormuz Strait",
-   "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNT2pnQmRwS2hyTG9UeXhMZjdnalNGTFVma0hocmdieHlfUEtsc0V4b2s2Y182VUwxZVFSd0tKWXVja3Z0bXRiMVdqZmJ5c3dUZWV2ZnZhY1hJazlFZGw2dzNmdzhxeVo4aV9FRmRtY3NseHBLUVRXQ3FzejZnTmpfdmZEWlZwVWl3enpfNUxPYnQ1elJHLTZ0aEpPcXFYUVhuZ245UVJmNXN1Wms2dXF5S1FBcEFKY3Z4d3NMdGEydk9PWXNUT3RzZlJrUzh5VS0wWUpHcm5qSzhCYmFYSy1CRzBkeUdpR1FGbEpkTmUyS19DLTFjWEHSAfsBQVVfeXFMTXdnQmRtcFdubFZvZWJFMWQwRG5PU1ZzUExMMWdIcnh1ZDlWYWtOQXJTcVlfMExXZldzQjVwZmN0RFVrTzNUY1pLYlJsY0Z2b1VFazA4T1E0SDhSbTB1UWE0eXVMRnRiZDQwVHkzVzUyT3ZjSUVTVWM1OFZ3Yk83cXgwdi0yRG5DZVNLS2hsLUVObmpDNXEzTElma0dTbFFkczNiNVUyTFp5SnY1YTc5b2VmRFo2SnFDT3NuUXZNNFRObVFaMTVMUXBXOVNhNjNIVk1QdE1RZENmSW1pUmprZDMyNUc3UjlYUXVtWWRMaXBvUHJ4OEIxeGx4VVU?oc=5",
-   "date": "2026-12-27",
+   "title": "Christmas Shipping Attacks Push Gulf Maritime Incidents Beyond 250",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNR3VyWk9qX0RsRTFITDA4Ymh6aTFXY0xZQ3Q2MmlWM1EyY3BkQmswbEtkV2dYakJyNDAxQWN2RXNpM01qRGNvSDVSMktwSWRxQ1BCemppbUFNZGxBS3Z4cU1abU9QR3E4YWZXY1NEcWtLNmpNdmF6eEZ5cUtlV0d3UWlzVmdpWjlsSXU2MUlaVkNtTHgtODdRbkhIdGxISUU?oc=5",
+   "date": "2026-12-28",
+   "source": "Global Trade Magazine",
+   "title_ko": "크리스마스 선박 공격으로 걸프 해역 해상 사고가 250건을 넘어섬"
+  },
+  {
+   "cat": "항만·물류",
+   "title": "Live - UN expert backs protest rights as Pahlavi calls for strikes on uprising anniversary",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA2Rzg2Y2dnOU14UjhTVjNPWFpxcHlsNjRsaVJMdVI3OWJWMnQ2VnVSRlg1WGh3R0FVR1BNTVdZRGtVWUFRVUUwcUVZRG8wNUlTTXlMUTZXaVhvY2R0ZGc?oc=5",
+   "date": "2026-12-28",
+   "source": "Iran International",
+   "title_ko": "라이브 - 팔라비가 봉기 기념일에 파업을 촉구하는 가운데 유엔 전문가가 시위권을 지지"
+  },
+  {
+   "cat": "항만·물류",
+   "title": "Iranian Navy Deputy Commander: US Has No Control over Strait of Hormuz",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNUVVhNWlzaHpfYjRFMlo1RHNvUmhCS2Y2NlZoTmloOU51c1MxQjBBaklDeFhWOUZtV3VkZ2k1bU5vR1NJSFJFVWpKQndWLXA2STVtbXBwT292eWhhdkQ4a1dpUk05SDdrbFNuOTRPcjNlcG1HZHpScWRpYUJ2WTBqY19FLWlFMndlbDh1aUREbk9nR2N5OVFERlZJZkVpNXFJYkVIV3Rya3kxMGxxM0R6Ti13?oc=5",
+   "date": "2026-12-28",
+   "source": "اسلام تايمز",
+   "title_ko": "이란 해군 부사령관: 미국은 호르무즈 해협을 통제할 수 없다"
+  },
+  {
+   "cat": "항만·물류",
+   "title": "Tanker hit by projectile in Strait of Hormuz, UKMTO reports crew safe",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNOWdZa21JOUFNWlEwNk1mZWxCdGpFRDV5aktpQkY3TDcydkV2WHlIcTZEU2NmcXN4MnEyWV9YYzhmSWs3MmxaMkRwY1pBSDhjVzJXdnFFdUZjMXp6MHB6ZW50RlFmNy0wSnU1R1VFRl80RjZic0hUOUdKck5ZMzNBOXVDN19pem1vS0xjdE5JaFV0S0xMYTlScFJQSWJIRk90MWg3dDdRUlF6R19t?oc=5",
+   "date": "2026-12-28",
+   "source": "www.irishsun.com",
+   "title_ko": "호르무즈 해협에서 유조선이 발사체에 피격, UKMTO는 승무원 안전하다고 보고"
+  },
+  {
+   "cat": "항만·물류",
+   "title": "Iran says more than 112 ships damaged east of Strait of Hormuz",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQdDlDdGR2VURrVmdSTFZzekdlLXYwSWVTem5qQjFNRkh5aVg0cFNCLTVtNDBCOEdvdTRsRG1SOWJwRHF5THhidjFHSDlhT3Y1eGVaTGhFU2FOaXhCVFpBZkd4R3pGRUF5YVUtaXdVbmt4UjhpRVplSEotckhMS3drWmMzSThDVkt0M1Bfbkg3UHBLZThwZTlNYUxyb3Vxc2hJWk53?oc=5",
+   "date": "2026-12-28",
+   "source": "İlke Haber Ajansı",
+   "title_ko": "이란, 호르무즈 해협 동쪽에서 112척 이상의 선박이 피해를 입었다고 밝혀"
+  },
+  {
+   "cat": "항만·물류",
+   "title": "UK maritime agency reports tanker attack in Strait of Hormuz",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPUUN2RUp0TFhyQjFaSi1PWmxSdm9wRVhDbkREUURLeno3QnFhSFFIV3ZPblJ1TUx1dEZxZVRHLTNvczZVdVdZMk4xTmlZOWlKVDZtVXFUM3o1Nzg4eGYteDlXWHdvNHVTLVdPS3VJaWN6V2w1RmYwczNBX3VXaEpTZklYbVB0SnJLd2Z3NGxJYzZ0NEs0cnA4ZWJsQmpxSmJw?oc=5",
+   "date": "2026-12-28",
+   "source": "İlke Haber Ajansı",
+   "title_ko": "영국 해양 당국, 호르무즈 해협에서 유조선 공격 사건 보고"
+  },
+  {
+   "cat": "항만·물류",
+   "title": "Over 112 vessels damaged by naval mines near Strait of Hormuz: Commander",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQVGxXU2tLZk5UY1FuRU5VX0hUN2F3WkZWaEl1d1VicUZDQ2Y0VEZndVFvR09lT3ZyRHdwT0Y0bUtJMGdNR3BWRGxWRU1lOTYtZjVCUmh6VDJ2bEdENjdkeGxWOUp5SnlmOE5JeGRNc3NFWFQyWWRkcElCbDlmbmQ0YVdpXzFCT2ZwZVdBd1R1WGM2ZGxoUTlQbHRVTkU?oc=5",
+   "date": "2026-12-28",
+   "source": "ABNA English",
+   "title_ko": "호르무즈 해협 인근에서 기뢰로 인해 112척 이상의 선박이 피해를 입었다고 밝힌 사령관"
+  },
+  {
+   "cat": "항만·물류",
+   "title": "US Navy Fails To Protect Ships; Three Vessels Explode After Hitting Iranian Mines In Hormuz Strait",
+   "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNOEdxSS1PNVhrVzg5OWpMVFo1VktGenZENWRTQXZKSnVxb2ZaVFgyYmdla3hWa0JGUEdsNVVZbWRtT055dFEtYTZ3VTdvQU1sN3BnVlNnbGl0RzJqSTE4a1V6NlhxckFreHFzZjlESnFzVjJSV0d6MmZuZnJfRFBTMVhsZURmSC01LWNqbHJfd2F3UkNJcDRobTVLb25xb09SWUtkZGVxamNuSk40WmhWTU1td2Z6cVVuZUw4N2hlNUxlcFMxX21taVBjTW1uN2t4Sjcyb2NleE5GRjhPV1l1THVlaHhyX1lMZXlJNjlia1VERWZHRE9OWWplWjh1Z0t5aXBnSWJpS05KZ9IBjwJBVV95cUxQZVMtYU0tcDdOZjVhUUtHLTdrT0h5WjNwS0FBYWdXNVp3X0UwZGZkd0lIbmVrWmk4aVIwaE80UC1BNlpyQ0RlaUNXeEVrV00wYlhqZGdhM0VqQm5aSDZlMjFtNk1ZODdaRWdjVnE2amlXckdLMmFvOU9qVjdnZmhORWtMckVDMGxvaG1VMFJUQlBaSDlScVJISjExbWwtOHVSc3YxX0dQTS01eXFWbUlfYmlPRUVmb1ZQN2RXRnBBMVllellqMmtkYmR2ZExFMnUzR0g3UzVaSEhuQ1gyenpVQUxCR1QxQnRHSUNBWEphcnpEYmJZczY3aC12cDJCcFNuMTlqcjNpaVVvQzFUUG1j?oc=5",
+   "date": "2026-12-28",
    "source": "The Times of India",
-   "title_ko": "해군 기뢰, 유조선 화재: 이란, 호르무즈 해협에서 선박 2척이 추가로 해군 기뢰에 부딪혔다고 발표"
+   "title_ko": "미 해군, 함선 보호 실패. 호르무즈 해협에서 이란의 기뢰에 맞아 3척의 선박이 폭발함"
   },
   {
    "cat": "항만·물류",
-   "title": "Tanker catches fire after projectile strike off Saudi Arabia: UK maritime agency",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQV3lvaFZqdXhqOEJfMnVvTlRDREtkb3BXaVUtYTlMbTRFMVg3MVd3OHItZXNOWVp5SzNzYnNTanlBc1VvdnVLYjhNUVBzcUw2ODlyZTRuZmU3LWhSUllxOWpka0EwVVBubVNzalgyMXJuNmtZOG12cjZpMUJ1QjFHTXpNdmVacU9Jc21TYnd0UHlXSmgtMENSOFlkYnpqSFRFVGx5Rm5TOWZhRzhxbWtkdVVjUmtmVjB4VEVJaGpCcWRLUQ?oc=5",
+   "title": "10 months of Iran war: The economic cost of Hormuz disruption and what lies ahead in 2027",
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNUjRNOTMzanJZN1FpY2U0eDgtajhxMlZNOTNoUW45d1lhekZ4andnZFJQcDdhcDBLbFBRTlZVbUNsSTNiNjlTZDNuSDdNb1lVMlJjZWRfZDh2c3NBR2ZhVGhJaG0wZmkyeEtQS0owUFczT3VaX3dxTmdzODFMY3E2S0E0ZExmcGlyelduQ24xWHRWODB1Z2J2RFE0YW9ZN2R2d2FoRjh4SUtQZzdTRVI5NnZiaU1lbWMtajl1WXRzQVFDMm9FVmxpcGlrNmtBRTFYSXkyQnNDY3oxdWNGU1HSAeMBQVVfeXFMTTRBYm5XTF9keWRqN05sdkcydGQwQ1VUQzVMMUNVV2pRTGdrUzNsM3hTNHhPdEVnbDVoTGVYcFVTcVhsbmh2ZUJKNjNnMEMxV21JX3l6SWwxR0hlem1aSDJlNVpBN3QtUHliRHlQUjhDUzIyX2Zsa1hvWmRfZ3NPSzlTTVBURTdrM25vRF9nUjJrWGpUOTBnQ2wyR05sd1BDYTd1Y01MbEhmODBkMjBWMGRNelk2ZU91YmwtM3FTMHFPbTBwSHkyeGJKWVpfMnAzVDQtWmhXVVJGb0JqSW54SUpJOE0?oc=5",
+   "date": "2026-12-28",
+   "source": "Moneycontrol.com",
+   "title_ko": "이란 전쟁 10개월: 호르무즈 해협 교란의 경제적 비용과 2027년의 전망"
+  },
+  {
+   "cat": "항만·물류",
+   "title": "US/Israel-Iran War: 10 things UAE residents need to know today (Dec. 28, 2026)",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQanBXTHVneS1wVGM1YjUwLTZ2NzNkc3Q4Uk0yUXlwLXdBd0FfR01KNzBiTGVPXzEwcWJvU1dFU1kwU3U1RTRDWmV1amdfMXJ3aUtyWEdmcUJMd2lBR01pN2hmcmo5NndFdFBNUFdIdFN6YUgtMlhUQ0kzV2kwWlBFR1FJRTlUSzBlMkhuRl9WZHpVV0Z2RzZwTDJwS1NIdGljNXRXSWZpcExoWENBamlmUXVIMlppX1nSAcoBQVVfeXFMTk5JS2VOeFFxdW0zcVF6TmJ1SlIySDJZN0JoTWYwblJIb1BRZTRuSW9MZG8wLTNuazRZdUwxVWFfQnVjV3NmN09WMFR1b21xRXEwOVJGU3hmRUg1bmo0enpTTF9kRV9hdkluRjdqLXJsLTAzRHBkS2owX3JVZ3doTXFmRDhhbC1aQTJGUS03eHJ5aUtydEdrRnk5VURnNUItMTNGbGh1bGNJRTM2S1BNbVcwT0FBVXl2OFJDYmVrdkxCVEdTSUdTZTJFdw?oc=5",
+   "date": "2026-12-28",
+   "source": "Gulf News",
+   "title_ko": "미국/이스라엘-이란 전쟁: 오늘(2026년 12월 28일) UAE 거주자가 알아두어야 할 10가지 사항"
+  },
+  {
+   "cat": "항만·물류",
+   "title": "Three tankers catch fire after hitting mines in Strait of Hormuz",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQbzlnVk1zMGR6NnJMWnhJeERRQWYzQ1pveXRZZUVMYU9fUHJhSE1BckpBTWJSUzU2SGZvcnJ3amk3aHpocEhBVWVhMWE4QmZPaVFtUWtFYlFLaWNLSzRYX1RZX3R6WHh6M3RPZk1YbFNEYy1fRDRYMW96T1B5dWstbGU3NE5FYmFidFZtM0tFQW93a0JmSmYxNVFDS3DSAaIBQVVfeXFMUDJwZ3FfRGFqRld6UEt0TnRsa1FObVhiTUdXQVo3ZHJYSnRYRmE2WkZNS2RHcF92M0hwZGxkMWVHTGVFTXpNbEhTWktUU1hacUIwWFc2bjh5enBabk9Na3JSNlN0OWhlejVWZFQ0UERZLUZlSW0zem5SSUFBY0ZIeDB0eHBnSFpsaUdHQWJqU01pVmUwVndMRHF2aG83ZV9YNGxn?oc=5",
+   "date": "2026-12-28",
+   "source": "The Siasat Daily",
+   "title_ko": "호르무즈 해협에서 기뢰에 맞아 화재가 발생한 유조선 3척"
+  },
+  {
+   "cat": "항만·물류",
+   "title": "Iran: How will the US protect tankers when it cannot even get its own … · Near East News",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNUGNWeVBOVF9yMTh5UExrOVNxZzZfOTY3dEZXVE1vaGRzcXNOQ2VESWhwWmpRUTNha1FKbWhKbjdiSXNpcUd5YlV5dHZLRW9rMjVnTkVvUkFYY2x4YUctWFR1bURVWTZQS3gxdGNNWThpNEhlSFRCQk05VlpqQ1QxeTZ5MUVYa0NqUG53M2d1Qkx2M2NRTkx4RXdfNmZ1dHpieEE?oc=5",
+   "date": "2026-12-28",
+   "source": "Yakın Doğu Haber",
+   "title_ko": "이란: 미국은 심지어 자국 유조선조차 보호하지 못하는데 어떻게 다른 유조선을 보호할 수 있을까? · 근동 뉴스"
+  },
+  {
+   "cat": "에너지·전력",
+   "title": "Shafaq News..Iraqi gas overtakes Iranian imports in power generation",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPZmNhYWx0RW5PX3ZXbUo0RVIyM0hJOURTd1VoenI2UVpjc2hNNmpNd1F3YVA1Q2djbXdEVS1VTEdaQUg2MWZOUXNSbFJCem0zckRiQVQ5eGtMc0RUUmJJclNMOC1pakplSUFlR3NhRUtnMm5fNVFzaDhZWFQzS2FfNENuSWdGZFlVUS11YWFR?oc=5",
+   "date": "2026-12-28",
+   "source": "شفق نيوز",
+   "title_ko": "샤파크 뉴스.. 이라크산 가스가 발전 부문에서 이란산 수입 가스를 추월하다"
+  },
+  {
+   "cat": "정세·보안",
+   "title": "Iraq appoints new military commanders amid rising tensions with Iran-backed militia",
+   "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1YUTRJVHZ1YUVKWUdnOU1CVnZxaW9uNjYxSl9iUGFsX3hoZ3ZZVmxWbW1JQnVmNHZMSEJN?oc=5",
+   "date": "2026-12-28",
+   "source": "Howl.link",
+   "title_ko": "이라크, 이란 지원 민병대와의 긴장 고조 속에서 새로운 군 지휘관 임명"
+  },
+  {
+   "cat": "정세·보안",
+   "title": "Iran says Iraq capable of resolving tensions with armed factions",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPVXo3RnJhOE1PenBxU0pkaUk0MmUxNEhQU0h2Qi1sSTRHWVRXRm82czFvaGh0SWJReDM4VUcwbkpGMFRHODFxbFlGWFJBU1Q2ME5IUVBlQ0tqUkZzZXR5clBJUl9Xb0YyZzREZXVBY1JReDVvMHlRVTdNaUttYmZ3cFV2SXZRck5NOEZZWWFkWnR6bjBuQnByVkNWem1WNUV3QTRsQ054MzJ4RFhKNVh6T3NaOWZZZw?oc=5",
+   "date": "2026-12-28",
+   "source": "Reuters",
+   "title_ko": "이란, 이라크가 무장 세력과의 긴장 관계를 해결할 수 있다고 밝혀"
+  },
+  {
+   "cat": "정세·보안",
+   "title": "Tehran denies interference in Iraq, calls talks with Iraqi delegation constructive",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9qaTg1ZGFtd0tFbUE4UUtQZHVoeS1LQ0U0OWowYi1sUFk1WWRlS3FyZ0dTUXJYRTFmY0xlWkVvSG5QQ0hYdDE5ZTZ0OWQ?oc=5",
+   "date": "2026-12-28",
+   "source": "Iran International",
+   "title_ko": "이란, 이라크 내정 간섭 부인하며 이라크 대표단과의 회담을 건설적이라고 평가"
+  },
+  {
+   "cat": "정세·보안",
+   "title": "Iraq’s factions face a test of survival: Arms or power?",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPNk1BaTlEbWJRbDA2M29vYzJTcktyNWhWdDBISWlzM1dEWWp0VkU0cEJuRVJ1RjRyZDJsUm90Tm13N3VuU0w3S1pLaEJsVlZMd3RwY1hleDFVejBmeTJ0bjB4MEpoTlcxZWdfWGFHUm5NYUExdE1ic1hDamIzWWZiUnRhYlVTX1ZMQ2dYeUhVVWJ3NG04anVEbEp5cmtSdw?oc=5",
+   "date": "2026-12-28",
+   "source": "Arab News",
+   "title_ko": "이라크의 각 세력, 생존의 시험에 직면하다: 무기인가, 권력인가?"
+  },
+  {
+   "cat": "정세·보안",
+   "title": "Iraq Puts Forces on Maximum Combat Readiness After Kataib Hezbollah Embassy Threat",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNMG9JNENYUWhidWMxek80dm9USnp1UzAxdlR3RUF1emdUdmdFT2ZlbTRnaF9VSHRWR1hzQnZaODA1YklacS1VSDkzVklIN3lsZEFiU3B0b0tWaVp3RnROWXRIUVQzNEVaQi00QjNQeGVRT2FUaXJSTk5mUmFvVXhJTlFxdENRV0NsOXhLZnhtbXBGLVhYSWEzbVV6VjdSM1VweE9rQU1ncw?oc=5",
+   "date": "2026-12-28",
+   "source": "The SOFX Report",
+   "title_ko": "이라크, 카타이브 헤즈볼라의 대사관 위협 이후 군 병력 최고 전투 준비 태세에 돌입"
+  },
+  {
+   "cat": "정세·보안",
+   "title": "Iran offers mediation as Baghdad cracks down on Iraqi ‘resistance’",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPSFU3S2o1eldSeWhlZllzSHRTTmZhSHE4RllJOUxEcDROS1hydndSM0ljMjNNZzdzQTRJWFhyV1l1akV4T1BWQzAySGlUalp1RUlKaVBQVE1jZ1JTNmsyVDJsdHdYa3lyaTlqcnQ2VUFtM0hwRl94X01nVjRDR2F3TnFGVF85NEZxa0puNU5MZlVlb3hNMUJoM1Jjc3pwRUllMzdB?oc=5",
+   "date": "2026-12-28",
+   "source": "Amwaj.media",
+   "title_ko": "이라크 '저항' 세력에 대한 바그다드의 단속이 강화되는 가운데 이란이 중재를 제안하다"
+  },
+  {
+   "cat": "정세·보안",
+   "title": "Iran's war with Israel has an ideological front in Iraq. Kataib Hezbollah shows why",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE15alpvSi04cHhhY29KcGF5Zk9laG9lQkpkZGwzVDlZRzk1WW1qWHNveU4yWHB5aDZ3VmVZTHRJY2gxREsxT29QWWtmQ1YyRXVwRUlMS3RkT1hRS2NNNGJPclhvdHVranYwZnlscGJ3?oc=5",
+   "date": "2026-12-28",
+   "source": "Ynetnews",
+   "title_ko": "이란의 이스라엘과의 전쟁은 이라크에 이념적 전선을 가지고 있다. 카타이브 헤즈볼라가 그 이유를 보여준다"
+  },
+  {
+   "cat": "정세·보안",
+   "title": "Iraq condemns Houthi attacks as Baghdad declares solidarity with Saudi Arabia",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQeFpwNmNlQlRuTFItdUE3NHNJNk11aWhOcDRuZ2dmUDNfT1ZHdTk5V2Q0OS1WaDl0bksxYXpXWXEydmd2NDRzZVU4NXpzRU1sVjZrWjVFZ0VENzlHZk5DUDN2dGxWSGI2U3NiVENfb0NTNURkcUFvT19vcVZ2RWJ6dnJUOVpSUWQteFJMMmtsUVBFQ1hIWHgxRnN4Z2dvdVBoYTNhLTI1T09mRmdlU1Bn?oc=5",
+   "date": "2026-12-28",
+   "source": "IraqiNews",
+   "title_ko": "이라크, 후티 반군의 공격을 규탄하며 바그다드가 사우디아라비아에 대한 연대를 선언하다"
+  },
+  {
+   "cat": "정세·보안",
+   "title": "Are Internal Divisions in Iraq a Prelude to Destabilizing Entire Region?",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQaUE4bUZkVmNxak91dGdPMVVVci1xQTUydndzSThtRXpEWUsyWHJVQzM0OWkwQVc0VFJZZmUwMTFDcjF5b2xYR0lCMU1vcEJSRWh6RmtTT2FaMjJQUEJVTFlwRUpDNjN6dlFILUphOC1mb1lGS1RlaDM3dnZXV25UT1o0R0xMVEtkUkhvNDJQUk5RVk5KdkFGV0lmM1BQMHZNcDhneGJSUU9qanFmV2JoRVFGdWliZVlw?oc=5",
+   "date": "2026-12-28",
+   "source": "اسلام تايمز",
+   "title_ko": "이라크의 내부 분열이 전체 지역을 불안정하게 만드는 전조인가?"
+  },
+  {
+   "cat": "정세·보안",
+   "title": "Analysis: Green Zone Standoff Shows US Plays with Iraqi Sovereignty",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOVWRWcUQxUkprYVNfRVlxdUlzaDdwb21XT0M2UklDSTdSc3dpNmVqd25rQlNqbktQY2ZDZ2xRQUtESFE2VTFnNFQtWjJCcWNFMmhOZEFNVE1xNEJmWXgtM01Pemw0cV9wX3ZGbkxTRnB3S2tnamlKblExSEpuck9iMk5ubzdYc3FDVHZzblEtMmtNQ1B6dGRtRWQ3UkQtRTVTYXlN?oc=5",
+   "date": "2026-12-28",
+   "source": "ABNA English",
+   "title_ko": "분석: 그린존 대치 상황이 보여주는 미국의 이라크 주권 침해"
+  },
+  {
+   "cat": "정세·보안",
+   "title": "Iraq builds 400-kilometre wall along its borders - ANF",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE8wQ2paMTNZUjBxWFkycVg3NWNlTU1iUi15RGVkMHV0ZEZFeDV5NnBDY29LU281dW5ienpwR1ltYU94S0ZVQnVpbDdQY1FnQQ?oc=5",
+   "date": "2026-12-28",
+   "source": "ANF - Fırat Haber Ajansı",
+   "title_ko": "이라크, 국경을 따라 400km 길이의 장벽 건설 - ANF"
+  },
+  {
+   "cat": "정세·보안",
+   "title": "Drone Targets Iranian Kurdish Opposition Camp in Northern Iraq",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNeVVaa3NkUGh3MVlGM0Z6Sl81OVdrYXFCcm5lOFVTcWwxcjRaM21YM05waWh5TzB3cUhzSE4yZDJaR3lHZDRlNGlyZ1F4cF95X184VThkZUZkUzVnNGRqVUF2MGtyNUVoVU9BMHhuUmM3cXdlOEd2UGNqZHVrVFQ5OUVvUy00amZScHNpYjNaLW55djJTVzNwVzdVcXdUWWR0VXQ0dTAxWi1uZ2h5dUNtbmJXMA?oc=5",
+   "date": "2026-12-28",
+   "source": "ClashReport",
+   "title_ko": "드론이 이라크 북부의 이란 쿠르드족 반정부 세력 캠프를 공격하다"
+  },
+  {
+   "cat": "정세·보안",
+   "title": "No extra-regional power can sever Iran-Iraq bonds of friendship: Leader’s advisor",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNaWg0Y2hkRVpMbHZiVDdseHZ4a2ZET2JhaXNiQXpWUlR6cHN6NVJEdk9pYm9aeGFhNEktRlRZcWc5NllUM1BsWjVIYXVENWZybGtmOTA0VG5ndEFpMXUtZDgyampEajhjejhYeGlxaHEyREJpRGxzN3hSSVBVRW8tZzlGbzZtcWwyaFI3aklWMEQ4YW0wVGJlV3k2S1RyX0JFQ0t3X0lsdDZILW84cXNEUjhrQUFROG1sNFdQbVpPTXdIampwQ1VvQjd3?oc=5",
+   "date": "2026-12-28",
+   "source": "PressTV",
+   "title_ko": "어떤 역외 세력도 이란-이라크의 우호 관계를 끊을 수 없다: 최고지도자 고문"
+  },
+  {
+   "cat": "정세·보안",
+   "title": "Iran denies interfering in Iraq’s standoff with armed groups",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQaGJGQ0h4Uk5hXzRuNXdSZjVKYXAzRTBxS21zN19rbHdib2d4WGVqQnF3S3pNWFFjdHlpNTh2TnFLVVRhWmhQeDBhRWNWZkRHYTd4ZFA2UjA0dzJCdWRyUjhDcktjVlgyZmcwYzNoSnpsSkhsRFctby05bU1wX1BpRy1NcWhTTGk5VkFOeVRQQQ?oc=5",
+   "date": "2026-12-28",
+   "source": "Antigua News",
+   "title_ko": "이란, 이라크의 무장 단체와의 대치에 개입했다는 사실을 부인"
+  },
+  {
+   "cat": "종합",
+   "title": "Iraq-Turkey Deals on Development Road Financing and Water Projects",
+   "url": "https://www.iraq-businessnews.com/2026/12/28/iraq-turkey-deals-on-development-road-financing-and-water-projects/",
+   "date": "2026-12-28",
+   "source": "iraq-businessnews.com",
+   "title_ko": "개발 도로 건설 자금 조달 및 수자원 프로젝트에 관한 이라크-튀르키예 협약"
+  },
+  {
+   "cat": "종합",
+   "title": "Progress in US Talks on Iraqi Bank Access, Payment Card Limits",
+   "url": "https://www.iraq-businessnews.com/2026/12/28/progress-in-us-talks-on-iraqi-bank-access-payment-card-limits/",
+   "date": "2026-12-28",
+   "source": "iraq-businessnews.com",
+   "title_ko": "이라크 은행 접근, 결제 카드 한도에 관한 미국과의 협상 진전"
+  },
+  {
+   "cat": "종합",
+   "title": "Iraqi PM Reviews Oil, Gas, Housing and Energy Initiatives",
+   "url": "https://www.iraq-businessnews.com/2026/12/28/iraqi-pm-reviews-oil-gas-housing-and-energy-initiatives/",
+   "date": "2026-12-28",
+   "source": "iraq-businessnews.com",
+   "title_ko": "이라크 총리, 석유, 가스, 주택 및 에너지 분야 이니셔티브 점검"
+  },
+  {
+   "cat": "종합",
+   "title": "State Award for Entrepreneurship Open for Applications",
+   "url": "https://www.iraq-businessnews.com/2026/12/28/state-award-for-entrepreneurship-open-for-applications/",
+   "date": "2026-12-28",
+   "source": "iraq-businessnews.com",
+   "title_ko": "기업가 정신 부문 국가상 신청 접수 시작"
+  },
+  {
+   "cat": "종합",
+   "title": "How Iraq's new strongman is gaining from America's war with Iran",
+   "url": "https://www.iraq-businessnews.com/2026/12/28/how-iraqs-new-strongman-is-gaining-from-americas-war-with-iran/",
+   "date": "2026-12-28",
+   "source": "iraq-businessnews.com",
+   "title_ko": "이라크의 새로운 실력자가 미국의 이란과의 전쟁으로 이득을 얻는 방법"
+  },
+  {
+   "cat": "종합",
+   "title": "Iran Sanctions cast a Shadow over Iraq's Markets",
+   "url": "https://www.iraq-businessnews.com/2026/12/28/iran-sanctions-cast-a-shadow-over-iraqs-markets/",
+   "date": "2026-12-28",
+   "source": "iraq-businessnews.com",
+   "title_ko": "이란 제재가 이라크 시장에 그림자를 드리우다"
+  },
+  {
+   "cat": "관세·통관",
+   "title": "Iraq's customs authority reports 4.36 trillion dinars in 2026 revenue, refers 17 firms to anti-money laundering office",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNYjdpOXBlWlJNbkE1Vjdod25CT3ZIV3RfR3NQbldCUVFOSW9IQk55aHNkTG5YRG84LXhkdnZJMU90SGVQZjg5YXVFWnM5RVpobzFYbzB1Q3hCaW9WNktkU1NxaklSOFVQSTFleFBwZ1lSUncwOXNUdkRrM1VBbFRHR3RLV2hiOTNQZXdCTzBDM2lPTWFMdFZ0MTd0UEFrUQ?oc=5",
    "date": "2026-12-27",
-   "source": "Anadolu Ajansı",
-   "title_ko": "영국 해양청, 사우디아라비아 해안에서 발사된 발사체에 맞아 유조선 화재 발생"
+   "source": "وكالة فيديو الإخبارية",
+   "title_ko": "이라크 세관 당국, 2026년 세수 4조 3,600억 디나르 예상, 17개 기업을 자금세탁방지국에 고발"
+  },
+  {
+   "cat": "관세·통관",
+   "title": "مدير الكمارك: 4.3 تريليونات دينار إيراداتنا خلال 2026 ..وحجم التبادل التجاري مع ايران يتراوح بين 10 و15 مليار دولار",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5YTzQ3MHBjMFRGNEVRWTJzS3dFWWd6RkhweEw2bzV2Ql9PbUVkV25zeFU4ZXhhVDQzaEUyejBfTnFfWHNDMGY0aUlfcGpGSWZ2am5VZW50SGExY1EySVMyRU9zVQ?oc=5",
+   "date": "2026-12-27",
+   "source": "الوكالة الوطنية العراقية للأنباء| نينا",
+   "title_ko": "세관장: 2026년 세관 수입은 4조 3천억 디나르에 달할 것이며, 이란과의 교역 규모는 100~150억 달러에 이를 것입니다."
   },
   {
    "cat": "경제·환율",
@@ -67,195 +331,11 @@
   },
   {
    "cat": "정세·보안",
-   "title": "Iraq on top alert as militia tells residents to leave US embassy area",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9NTEpKd005SExFRkFFVXhramhWN1R1eE15LTRJQklNYXpXN0lLck5PRFV3QjdNMmJ2QzlISHZ4ekY5aW5jYUV6UzZwYjhTMTBsOGlUY3RWWXdrWjZ1ZFhV?oc=5",
+   "title": "Iraq appoints new navy, air defense commanders amid heightened security alert",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQWXgzS1JaWENIQm50dHVFQ3VHTjZzY2JXYXZONExsTm1MTm1RVlpXTmtQOTVoUnZ6RTZLM25JVmlCWTRLblBMUFFwOGtDSHItbmJQTUJYMlN2bkFhdTN6ZS1lbTFSZldtZ1FpOHZwV3lMbFYwcmNQRE9GZUl2UHU2c0thV09FT2FERDRZT3k0OUdBWEhXY2hqQnhuelpnMHJaQzhDLUMxbEI5Nld2S0NXaVc1S1k5N1BtM09zcnMybThxUWRsYjJIMVBtc3dHUkXSAdQBQVVfeXFMTXJhdThPUnIwdE44WWs0R0x1Ti1idzJUbHNicmtWaFFoekozVlRYWm4wX055R0cxd1JnUFVMWEhtaU1vbnZuam5kZ3N1TUhielkwNEhkdlpVaU1vSG51dFFxRTE5ekwxTlNNYjlJaG1DQXR6OFE2OGV3aU1GN2FZWkRFb1FXWG5LdDVGRS1jSFVBejRsRUVCRDVVV3hIRC1DU1JBeEIwWl9ITC1iVWtuZmhNclRuQmsyNU5ldUg1NS03QWdBMUlkOUpjTWotaUtyWENhVk8?oc=5",
    "date": "2026-12-27",
-   "source": "Nation Thailand",
-   "title_ko": "민병대가 주민들에게 미국 대사관 주변 지역을 떠나라고 지시하면서 이라크가 최고 경계 태세에 돌입했습니다."
-  },
-  {
-   "cat": "정세·보안",
-   "title": "Iraq raises security alert after militia threat near US Embassy in Baghdad",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPMndTOExJQXU0QVVWY0dpVnZvWV9hLU1ZQklUTkc0MWdBUmFXRjZBY0haemVyMEkyOVZzVEFUa1JYWUNmOVZpSUlDemgwejhZbF9NLUpHUEl4WkRkT1BLclBmWnUxcDNoaWhkb3FmMnVQdmJxYmExWElFRUFkZmdPZ0xrazZHLWNZY1Z4WnMzSzRWVk9sTzJlRW5NQ0lKMmxuaTBic0dEc1VfUmNoYWhWOWNGSQ?oc=5",
-   "date": "2026-12-27",
-   "source": "KOMO",
-   "title_ko": "이라크, 바그다드 주재 미국 대사관 인근 민병대 위협에 따른 보안 경보 발령"
-  },
-  {
-   "cat": "정세·보안",
-   "title": "Live - Iraq on alert over Iran-backed militia threats, Israel targets Hezbollah military chief",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA2Rzg2Y2dnOU14UjhTVjNPWFpxcHlsNjRsaVJMdVI3OWJWMnQ2VnVSRlg1WGh3R0FVR1BNTVdZRGtVWUFRVUUwcUVZRG8wNUlTTXlMUTZXaVhvY2R0ZGc?oc=5",
-   "date": "2026-12-27",
-   "source": "Iran International",
-   "title_ko": "라이브 - 이란의 지원을 받는 민병대의 위협에 이라크가 경계 태세에 돌입, 이스라엘이 헤즈볼라 군사 사령관을 겨냥"
-  },
-  {
-   "cat": "정세·보안",
-   "title": "Iraq disbands three brigades. Can Baghdad win over Kataib Hezbollah’s fighters?",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNTk9oU3A0ZTJ2dUJXOG9lZUJYOW1zWl9aNmZ1cjlwdEJhTUJTTGxOd0I5VnFGU0l3ZDB6VlNiRVVUUWJUaXBiSDVKM2tTQk5ISFIzcEE5U2FFYVE4ZkxsNVBkeXdDamszVWNSNGVrUDlpb3VkU09PeUx3djVrd05YR3hzNWJYTk81RWNPZzZma2J1b0IydklJanRzaVJ5NGlRUjAySDN1NDhsNkxzYUVIUmRpQQ?oc=5",
-   "date": "2026-12-27",
-   "source": "Defence24.com",
-   "title_ko": "이라크, 여단 3개 해체. 바그다드가 카타이브 헤즈볼라의 전투원들을 설득할 수 있을까?"
-  },
-  {
-   "cat": "정세·보안",
-   "title": "Iraq on High Security Alert After Kataib Hezbollah Threatens US Embassy in Baghdad",
-   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBsNGt2dmZpbkZETFpjTEFUTGYxNGVrYlJPM0Q2VVFJNjRUbFd2VmdmQmFGeHZiTTNZMmc4NE5vRWFhLW1OWXlheThQdUtTVGhRVy05ZA?oc=5",
-   "date": "2026-12-27",
-   "source": "Yemen Online",
-   "title_ko": "카타이브 헤즈볼라가 바그다드 주재 미국 대사관을 위협한 후 이라크, 최고 보안 경보 발령"
-  },
-  {
-   "cat": "정세·보안",
-   "title": "Iraq Arrests Kataib Hezbollah Leaders; Group Issues Warning Near US Embassy",
-   "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1iVWp3dXUwdjVJZ2xyQW1aMnFyZTNRNGFsWkUzRjhXaURHb3p0Q0d2cHlmc3NmSFZrVVh5ZVNGSzBkQQ?oc=5",
-   "date": "2026-12-27",
-   "source": "الحرة",
-   "title_ko": "이라크, 카타이브 헤즈볼라 지도부 체포. 해당 단체, 미 대사관 인근에서 경고 메시지 발표"
-  },
-  {
-   "cat": "정세·보안",
-   "title": "Iran’s top security official vows revenge against US over killing of IRGC members in Iraq",
-   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5BZjNtdG8xMUxKcThCb2o5M3JkbkpJUUE3NmRlVEpNVTBRb0dBVkFsSEZtZHVQUUdDVHV0RWNJQUlHMWNzS2xNQVBSd0M?oc=5",
-   "date": "2026-12-27",
-   "source": "Iran International",
-   "title_ko": "이란 최고 안보 당국자, 이라크에서 이란혁명수비대(IRGC) 대원 사망에 대해 미국에 보복을 맹세하다"
-  },
-  {
-   "cat": "정세·보안",
-   "title": "Iraqi Government Eases Baghdad Security Measures After Releasing Most Detained Kataib Hezbollah Members",
-   "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPMFlqOTRnVllmTDhkY05KQVJIMC1USF8zTldoSGZ2dzZOQnFsbktxOUc4QUIwM1NadEVnQjRaWkZhSWRGbDc1MkM2bzFTaG5FX3Nnd21ReUE0Y3pXWnNtazJwY0ZjT3FsN0pMQ1J0REl1dHpyZWZXeGVQVjFZVlQ5WDlod2xKNjg5Qkp0bldZU1BFNEI3N1RZRXhSNjZJUFQzU2xzVHZWVDlaLU1hR1V4UVdEMXU5d09HUlNRTXl3UHVJczV4dlEtSndkVGVCRTVKb2pzcU9JWlVqcURGcmp2OFZmZlFES3M2Q2c?oc=5",
-   "date": "2026-12-27",
-   "source": "NewsCord",
-   "title_ko": "이라크 정부, 카타이브 헤즈볼라 단원 대부분 석방 후 바그다드 보안 조치 완화"
-  },
-  {
-   "cat": "정세·보안",
-   "title": "What is Kataib Hezbollah? The Iran-backed militia that put Iraq on its highest alert",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQaGo0ZlZlRXNKay1fVlpRS3JsdmJYSHVJd2xqZHFVZWtWbDE3ZEY2cUV6T2Zxc2lqX2QxZFdUY2J3Q3V5RUdCNl91UWQ1akpjYWpMT3BFeTdqZHlubnpkMXV5aWFKcUlWWkh3czBDMjZOYTZzMXRPa3ExcG5UU1ZZcVJVTFBHeElIUDUtVEVWVkg0YTItWVhZV2R6MDdfaEE3WUVMOUd5TE9sWjNKUUI1UGtB?oc=5",
-   "date": "2026-12-27",
-   "source": "Nacionale",
-   "title_ko": "카타이브 헤즈볼라란 무엇인가? 이라크를 최고 경계 태세에 돌입하게 한 이란의 지원을 받는 민병대"
-  },
-  {
-   "cat": "정세·보안",
-   "title": "Kataib Hezbollah orders fighters to stand down as mediation efforts under way after US embassy threat",
-   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNTHFlcUM5N0Z3bWVPemYzUTZINGdJNmZ2V0lwUHRkZnVOWElCRC1mcEZZN2dnR2s4SU1ueWpYYmduUmlCVmhjY0Y4SnZ3LUFVUkcwb1gxbmo1Wi02SF9zSGx0cVVlYjJ5VHFZY2I2NzVsQXRQOVIzMGRfOGJsM1N4dHQ1VzAxTUlzR0ZRb3paakNOR2d2VkxXdEEyOExVVmtMQ0dkU0Y1QzZHdHlGN0N6ZDdTbnhQNGIteWhUbFNhQWFGd094ZVFlZlR6cU5mVjVQUEFvNzdIbDNzTzNCV0hBWkU0TmJkdzRVdUZ3?oc=5",
-   "date": "2026-12-27",
-   "source": "The National",
-   "title_ko": "카타이브 헤즈볼라, 미국 대사관 위협 이후 중재 노력 진행 중인 가운데 전투원들에게 전투 중단을 명령"
-  },
-  {
-   "cat": "정세·보안",
-   "title": "Iraq raises nationwide security alert after armed group’s threats",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNSjJJUDN5RzRtNnlFdDNBWXBacWtvNVY3T1l0WE8weWZ5aG5PQ0tNeTZQSkJiU2RSQWNqcXRsLVhNVndGS2tmaFVKSERjM3FiLWI3Y2lTT2VPSWtfZWlWUmpvUHI5ZnZ3V3drd3BxUXFKVVFhcWg5anJYSE8xX0JiU0c2NUZQZUhHSUxjN0hHR3dGLTZE?oc=5",
-   "date": "2026-12-27",
-   "source": "Goa Chronicle",
-   "title_ko": "이라크, 무장 단체의 위협에 따라 전국적인 보안 경보 발령"
-  },
-  {
-   "cat": "정세·보안",
-   "title": "Iraq’s leadership discuss tensions with Kataib Hezbollah",
-   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9KSWJKRVluUFk0ak1HQmVIdENHNlZqUDNyeVpVaE1zZW9BMHJubTVZUVdLMm9PQWY3cjFpNHpLcG9Sbzk4aVBxZEZsNA?oc=5",
-   "date": "2026-12-27",
-   "source": "The New Region",
-   "title_ko": "이라크 지도부, 카타이브 헤즈볼라와의 긴장 관계 논의"
-  },
-  {
-   "cat": "정세·보안",
-   "title": "Iran Calls for Calm, National Unity in Iraq",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQbEU5eENBTklMcWhVRGJNSm8weWlFRzdINURabVVtOTRPcHl3OUxvZWtmRUhYSEpZeWdnTTZsTi1td1ppUXlZU2h1WXlLaW5fdzNJb0F3bHpoV0x2c2pzMXI5cXhDX3p5aW1tLVZjQVRvUFduakNxemswcDFwRVdueDBPdjVubFJETFlJNEh1dzhLNnVTSUFJSWNkUdIBoAFBVV95cUxPcTVCckJndzNMRldqcFBPZmxyZnhXLTFTVzJVdGhvVzBHYV84UlJ0c3UydGZXRlM0VFlsUWhoUEw2RE5IbDRlZ0RyZzdYTWZKZ0lOVGZGQ0JLa2NPWnRiWml1OFhOdTdFeC1JT0FZX0dXYVR3NGlXLWp0LVAyZHNpRTdYcmd1RDVGeHRXYlVZVGhNMWVPYUNUSW1VcERBajZD?oc=5",
-   "date": "2026-12-27",
-   "source": "Tasnim",
-   "title_ko": "이란, 이라크에 평화와 국민 단합 촉구"
-  },
-  {
-   "cat": "정세·보안",
-   "title": "Iraq’s SCF Calls for Emergency Meeting amid Escalating Tensions between Govt. and Kataib Hezbollah",
-   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPUXRtRVJWbW83WlQtTTdVMGp2UW90N1B3N2ZPRXV2ZmVDTkxYVHYzelNBd1o1SndIWS1ZSUpkWHRpYmI1OVdpZ3lpc092b2FmTzA4bGNvREdWaElyREFkcVpmMWVmdi1kQ1lXTExTbDhQb1ltYlhIU3lLNnY4SWpJMU1aMnJ6RTJGTk1XaVJQOXRRc29lekNpZUN5NU9sUFV4c1lVYk9YOWdQU0dCTE5tUk40SlVhbDlUdzRwYnE4ZWtfb18xQ3dQeWxUZk9leTZackJ6dVRUTQ?oc=5",
-   "date": "2026-12-27",
-   "source": "اسلام تايمز",
-   "title_ko": "이라크 SCF, 정부와 카타이브 헤즈볼라 간 긴장 고조 속 긴급 회의 소집 촉구"
-  },
-  {
-   "cat": "정세·보안",
-   "title": "Iraqi armed group Kata'ib Hezbollah issues threat against U.S. embassy in Baghdad",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQQnZZN0hCUDkzRkN4NHh5Qkk1eWpualIwM0tVdURYZE5XaC0tY2V1Q2FTb1VoYm1aeXpZU3E4WG1CQlJJTEtsTllQRDNhdDRSV2p6VkZNaWVhR3BPY3hWTHlsNEVNYU5xNUZJclViTmJyVFFROFlEaGdtbjU5aWh2X1psVXZFcjRYd0gwckdMeFg2Wi1fS1BjNDdUd1N2Yk5NZ0pxZ0Y4bEQzbHE2bml0Z09USlNEb2FwUm1oUHNkSFFRdTltbWgxUHdDYw?oc=5",
-   "date": "2026-12-27",
-   "source": "巴士的報",
-   "title_ko": "이라크 무장단체 카타이브 헤즈볼라, 바그다드 주재 미국 대사관에 대한 위협 발표"
-  },
-  {
-   "cat": "항만·물류",
-   "title": "Strait of Hormuz Oil Spills: Everyone Is Poisoning the Gulf",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5CcVIyeHB1S2h5TllPVWp6MW1pU0p5NjR5X2pvVzR6d2VZWHROT2F1dkd1MGJMdy04WjFsVTlQcTJCWWhxRDhBWHU5dkpNUlFpTEhVdjNBOXB6aUNnMkVxVDZtUXc2X3VMVUlPenc3Vng1NjdnUXc?oc=5",
-   "date": "2026-12-26",
-   "source": "www.ahmedshihabeldin.com",
-   "title_ko": "호르무즈 해협 유출 사고: 걸프 해역을 오염시키는 모든 이들"
-  },
-  {
-   "cat": "항만·물류",
-   "title": "Middle East LNG shipping recovers to 50% of precrisis level",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNeEJnZDJ5cW5uWHA5LU5mSktydzJVMzFXQ0VLWVpRRGpMeEZHSmdWZ3hjQzhJaXJUbDJBOWtuRGc2Z2pqbmhnZnBocXpiaGZCc3RyU2hWbm16RTJXMGVuUUxKa3pwZjlXemR6b0pMR1hwZTM4R19HeUpmUURlVDgzSHhuX3BMVlJ0Y0VESllEZmN4Q2tzUHNwSldWekZ0VEE?oc=5",
-   "date": "2026-12-26",
-   "source": "Nikkei Asia",
-   "title_ko": "중동 LNG 운송, 위기 이전 수준의 50%로 회복"
-  },
-  {
-   "cat": "항만·물류",
-   "title": "How the Iran war reshaped Gulf economies in 2026",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxON2xwejRiRjl3eHo5dVhjb1dnZDNZU2FaSnRaaUlBZ2dVbVRPVXNaZDlyXzljUERGbk9XZFRNcTFMaEN0NzJCaXFYMnVieE9ya3hYOER6QmE3MzY1N0h2UHFweXpORWJ2TEtuTlY4Y2FtOWVJRnFwd2dDbFlFY0l4X1NnT1lkbVd6djJELTlxMA?oc=5",
-   "date": "2026-12-26",
-   "source": "Al-Monitor",
-   "title_ko": "2026년 이란 전쟁이 걸프 지역 경제에 미친 영향"
-  },
-  {
-   "cat": "항만·물류",
-   "title": "Iran reports more tanker fires after mine strikes in Strait of Hormuz",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOUlowcmhsQm9oN1pnMDlzRVp3NTNoejZSM1ZENTUxZVdDUjBmbFQxeEl2WnhqMmN4ZkNfUVlpRDJZaGFscURXZjNkSmVWcm9wckpUZ1ZkNEVSZGxHbzZXYjQ4c005WXBaQ0gtcE5FN0Joc21HbVQ1SDJRU1FZNnhmeHY4THY2UXdsTjRISzhMRGdNRU93VEMwR0Q0MFR1aUZaMnRNag?oc=5",
-   "date": "2026-12-26",
-   "source": "Tehran Times",
-   "title_ko": "이란, 호르무즈 해협에서 기뢰 공격 후 유조선 화재 추가 발생 보고"
-  },
-  {
-   "cat": "항만·물류",
-   "title": "Four Tankers Catch Fire after Striking Sea Mines in Strait of Hormuz",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQSVowUUd3NUpVUG1wcG9VaUs2UlQyUXRac2V2YkpvdXRIMDZFcGpZSWx6bVF3aVNHazB4ZHd0bmY4TUpycGw4cDhHei13ZEVmbGVTRmJnVWN5bTNlVGZyZHJlOFd5S3VXRjlLMDdLQWl4azdLb0xKcHJDNjBJOWlfN18zd2FpYURxRG5yb3h2Sk9OS2lidGx2WEhyVEZRanBpZ0o2MWxyQ3ZlRTJGRE1GYnhzMGxmZ1VqeWVTTG1B0gHDAUFVX3lxTE9OR3JVQ3RZZTBiNXdBZ1dWblRhZDFQcmxONjRUYzlhLXhSNlY1eWx2SlgxNnd6LUE3OXZDcVFPTDN4TnYzc19TZjJfUWlQSnhxNTJkd3RZTnJheXptRUw4em5zaTJjdjRtRFNYRGhvYTVhbGVwQXZQbTNaWnBheTl5Z0QyX3d4U1IySWtfeUR4NjlwSnctSjNOWGhXOUhGV1MydWVZSGJwajZtREQyeDlYcHRfSUpHUEVyNFRBOHdYZDlTWQ?oc=5",
-   "date": "2026-12-26",
-   "source": "Tasnim",
-   "title_ko": "호르무즈 해협에서 기뢰에 맞아 화재가 발생한 유조선 4척"
-  },
-  {
-   "cat": "항만·물류",
-   "title": "Iran says 4 ‘violating’ oil tankers explode after hitting mines in Hormuz Strait",
-   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1ERVRYY1dQMFRTZktVV3JlNFIxZ0NzTDJuRFB4Rzh3a1p5YW9QTXhtQThmTEM0b2F5LTNxM2lNbDk3ZlpEQzlQSkx0aEs1TGlVbnVvR0dodTc?oc=5",
-   "date": "2026-12-26",
-   "source": "chinadailyhk",
-   "title_ko": "이란, 호르무즈 해협에서 기뢰에 맞아 4척의 '불법' 유조선이 폭발했다고 발표"
-  },
-  {
-   "cat": "항만·물류",
-   "title": "What happens if Iran closes the Strait of Hormuz?",
-   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1mMDZFaUlmZ2YzWVJwSmtIOHBOOWJWdUNNc0cyblVFZ3VjTUNsbU1uUDctWVB4VmFnb3d0dFJjMjAyS0xxTUlYWC01dTc5b1JFOGtIaUhSalE1WTBzQVlqS1h2cm15c1FhNko1eGtyS2hheXkxQWpvOQ?oc=5",
-   "date": "2026-12-26",
-   "source": "Latest news from Azerbaijan",
-   "title_ko": "이란이 호르무즈 해협을 봉쇄하면 어떻게 될까요?"
-  },
-  {
-   "cat": "항만·물류",
-   "title": "Iran live updates: Iran-backed group in Iraq appears to threaten US embassy",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQc0FfQURhMVQyVVlucWpBY1I2MWJhUnJkYU9SWmJvTTJqeWpkQ2hrMkVWSUM0a1A3NnltTEVnVkNpYUZyajRsNkJmTXkzVGo3ekRzdTlkMFRVSkFpVENKMU5Bak9rUWkzUUZGQUl2d0hxX3pMdElLZjM4anhFN3ludl8xTTJ1OGVnYUl5QV9Xck0?oc=5",
-   "date": "2026-12-26",
-   "source": "Yahoo",
-   "title_ko": "이란 관련 실시간 업데이트: 이란의 지원을 받는 이라크 내 무장단체가 미국 대사관을 위협하는 것으로 보임"
-  },
-  {
-   "cat": "항만·물류",
-   "title": "Two Oil Tankers Explode in Western Strait of Hormuz",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9rR0tNcHo3V3loOWYzMGEwa0Q0UlFTaUhVczdQVWE3U1pmLXFCRHA4a1d0QnpHVWFFZVVvY21HTGxzX3ktX2c4UkczTlo3cWdMQXp0cFJqeGc3eWF0Q2EzV0xBQjd5RVo0UlRXbkRSbFBUSExUblZJWXUwYw?oc=5",
-   "date": "2026-12-26",
-   "source": "WANA News Agency",
-   "title_ko": "호르무즈 해협 서부에서 유조선 2척 폭발"
+   "source": "Al Arabiya English",
+   "title_ko": "이라크, 보안 경계 강화 속에서 신임 해군 및 방공 사령관 임명"
   },
   {
    "cat": "경제·환율",
@@ -264,14 +344,6 @@
    "date": "2026-12-26",
    "source": "IraqiNews",
    "title_ko": "미국 달러화가 바그다드, 에르빌, 바스라 전역에서 168,000디나르로 안정화"
-  },
-  {
-   "cat": "경제·환율",
-   "title": "CBI foreign reserves rise above 111 trillion dinars",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPU3htMVpUeDFNaEY0TngwVmF2Q1M5b01CNFExZlk3ak05QmRMMTdOZXV3R29YVDhJMzk3TXN3N0dsc243bGhaU0Y0R1Uxdlh5aGpnLVhBWlJXZ0pBUTZOZzZJbWJDbWtveTVCS2ROTE4xODlHVGpsWFYtdUFjMk4yQjE0Nl85ME1XWEFFWXRNU2N4ZTRjUWpoOTNJWjZMUkEtUG83RTZaT3o?oc=5",
-   "date": "2026-12-26",
-   "source": "IraqiNews",
-   "title_ko": "이라크 중앙은행(CBI) 외환보유액, 111조 이라크 디나르를 상회하다"
   },
   {
    "cat": "종합",
@@ -314,14 +386,6 @@
    "title_ko": "이라크 세관, 외국산 담배 밀수 시도 적발"
   },
   {
-   "cat": "경제·환율",
-   "title": "Iraq’s Central Bank Lifts Foreign Currency Restrictions on Three Banks",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNczNGR2FaMGJHVndfeGM5UkhrZlY1YUpDVzEyTmZOVXhueDNlaVMxZkpLLUk5dmdCRWxXTGI2bXJ2SnVVS2ZJVmZqakJGOU02ekM0bjkyalRjRThaaWpTTUNtNXZiSTM2SXpHczRDcU8ycExmRUdCTHVubXMtRDQ3azhKSzdaQk5qalBfZmJGSQ?oc=5",
-   "date": "2026-12-25",
-   "source": "Sada Elbalad English",
-   "title_ko": "이라크 중앙은행, 3개 은행에 대한 외환 규제 해제"
-  },
-  {
    "cat": "종합",
    "title": "Electoral Commission and International IDEA formalize Cooperation",
    "url": "https://www.iraq-businessnews.com/2026/12/25/electoral-commission-and-international-idea-formalize-cooperation/",
@@ -336,22 +400,6 @@
    "date": "2026-12-25",
    "source": "iraq-businessnews.com",
    "title_ko": "이라크 주식 시장 보고서"
-  },
-  {
-   "cat": "관세·통관",
-   "title": "الكمارك تُحبط محاولة تهريب شحنة سكائر أجنبية في المنطقة الشمالية » وكالة الانباء العراقية (واع) | اخبار العراق",
-   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1CRmh2eVBvNWduREVyZElLMURxVUg2Rl96N09RNkl5ZW84ZHlQTVFHakZxU0xpdThxS3Vza3hRbE5wY1p4SWhSaUFOazQ?oc=5",
-   "date": "2026-12-24",
-   "source": "وكالة الانباء العراقية (واع)",
-   "title_ko": "세관, 북부 지역에서 외국산 담배 밀수 시도 적발 » 이라크 통신(INA) | 이라크 뉴스"
-  },
-  {
-   "cat": "관세·통관",
-   "title": "ضبط 3 شاحنات محملة بمواد مخالفة عند مدخل بغداد",
-   "url": "https://news.google.com/rss/articles/CBMilwNBVV95cUxQSDBNX2NZQXp1anY2RGc2cy1yVzgyeXdYOEpxUEEwZndwX0FFdDV2a1VvNkhhRnE2VnA3Qy1LMGpvRFNoMjJhY2dIMXR5bjdxczk5cTFhcU1zejY1VEF0X21leW9Db3RZOFFVYlhDTVNTRnlOcHl6SE5QSG54NmhCN1RESHctWjFsZnpGeHpaaEg5T3RkMEZIYWNYREJpc2FPVk5hbmVuUld0MkdHYlh0WnRDTDBram1pYUJYQjd6Y0JEZmJrNHdlVlhXUVhUeDlzcmNucFVGQ0dJM1p5WlBzdHQ2OXFNejBNRHdyNTdzSkdaNVFkbHBtOXdWeGgxSDR4cDRjZmZ1ekd0eWswN05pc2FGRW53U19uaVRzcHBVU0Z6SkpYZTNjNld4bVFkdHhYWVVHeUZPN2x4U3VfVEh4bkloZVU0ak5UNzZQQ3Y1YjAxc1FCOHN4TkZETXEzUjFDOGRWTUtDNjd3OUE3aFlmX1lub1ZKdXlYNHhOazVZOEdLUzlzNHdqMW8tUldWZjk3SUpLcUtUaw?oc=5",
-   "date": "2026-12-24",
-   "source": "Rudaw",
-   "title_ko": "바그다드 입구에서 불법 물질을 실은 트럭 3대가 적발되었습니다."
   },
   {
    "cat": "경제·환율",
@@ -403,11 +451,11 @@
   },
   {
    "cat": "관세·통관",
-   "title": "الكمارك العراقية: 1.462 تريليون دينار إيرادات بـ5 أشهر",
-   "url": "https://news.google.com/rss/articles/CBMi_wNBVV95cUxNZ1VUUk90eHRRdVVUVzFNandMeHBmTndOM1QtVzhxQS1zalcxSmhfdWplLW51QW9YcHVnQWdQQWNOZEg4M3NzWWxMQkNwd2ZGc3I4VG1fOWdBdW1GMElhMkFBTS13UEZwdE41RWtMVzBNQllNdzVqaEtvN2RSUnJLNGNhVGdaU1RSTVpZS3lQdEMxeFAyZzRDSEtOaFplb1J0M2QyM0FlaXJfYWlJVDRrWjVPbWs0ODc2cE9rYlh2UDlicFhrTlRzZjZ5R1BldDB6MjJBOUxKaHR4T0UtZVhnbjRrbEZSZnVzMEhnZTI3cHFNaS11YkVhbE1jUzM2Sjc0MVBuNXhXLW04X3VLb1Q5aFF6bE1hUW5kZ3NVdXhSWjJNQTRvTzNQQmtGN0l5OWpsUUZpbGY5anRvOFRINzh2R1NnTGdqY3JXTjNkVlEta1BwYVpsWUp1Y1dNLXQxZl9JYk1HbnU2ellRQWpiQURYdjlibFVRZ0tscTBQVFdfYnJuQllTMy0wY1U4Rk5Pc1JvdjgtUWl0cEZMdDd3Qk1YR20tSTlyVkltODVHS2FjTmR5anNnM1czTm1NRDNabHo4NVNlU0ZodFdDaDh4ZEM3dEMwWnpnZGdjX0ZKN2FJZXBtTVZ1QUZONHdocy0ySE9oS19ZdTU4ZV9hZFBDTWFj?oc=5",
+   "title": "الكمارك تُحبط محاولة تهريب شحنة سكائر أجنبية في المنطقة الشمالية » وكالة الانباء العراقية (واع) | اخبار العراق",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1CRmh2eVBvNWduREVyZElLMURxVUg2Rl96N09RNkl5ZW84ZHlQTVFHakZxU0xpdThxS3Vza3hRbE5wY1p4SWhSaUFOazQ?oc=5",
    "date": "2026-12-23",
-   "source": "rudaw.net",
-   "title_ko": "이라크 세관: 5개월 동안 1조 4,620억 이라크 디나르의 세입"
+   "source": "وكالة الانباء العراقية (واع)",
+   "title_ko": "세관, 북부 지역에서 외국산 담배 밀수 시도 적발 » 이라크 통신(INA) | 이라크 뉴스"
   },
   {
    "cat": "관세·통관",
@@ -418,68 +466,12 @@
    "title_ko": "세관: 다르만에서 밀수 시도 2건 적발 - 샤파크나 이라크 | 이라크, 나자프, 카르발라 및 전 세계 시아파 뉴스 통신사"
   },
   {
-   "cat": "경제·환율",
-   "title": "US dollar holds steady in Baghdad and Basra",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNQ3poX1pScTRFUmg3SENGd05SYlRGemVJLXMzeTNUNXNjSkQ4bXVCaVlHbG9vc3FHZG9HNEZRRUJuM3YtX2lBQTl6bndvMTFyNzVDaGd1OC1VNkdtcVpSeTZ3dzFpX3o2VExqRkllTU9oV0Rvb2ltYTJpQzJSRlRMUThlcnJXNm91VzdXbERNaUd1OTdPSVgwR1hNdV9mc1RyUlJZTnFNOFZwZ0E?oc=5",
-   "date": "2026-12-23",
-   "source": "IraqiNews",
-   "title_ko": "미 달러화, 바그다드와 바스라에서 안정세 유지"
-  },
-  {
    "cat": "투자·면세",
    "title": "Egypt cabinet approves customs law changes to cut clearance times, protect investors - Economy - Business",
    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE42STlsMm00V29HSVlQRlAzUXlVTnBBclVtYTB1RVY5N0R1X0ZJZmhTSFJjZmg1SGFwa2ZVYVI2d0xSNDBXbjBwMzhwU0xmYnFoUEJpSjhMbkk?oc=5",
    "date": "2026-12-23",
    "source": "Ahram Online",
    "title_ko": "이집트 내각, 통관 시간 단축 및 투자자 보호를 위한 관세법 개정안 승인 - 경제 - 비즈니스"
-  },
-  {
-   "cat": "종합",
-   "title": "Iraq & OPEC: The Way Forward",
-   "url": "https://www.iraq-businessnews.com/2026/12/23/iraq-opec-the-way-forward/",
-   "date": "2026-12-23",
-   "source": "iraq-businessnews.com",
-   "title_ko": "이라크와 OPEC: 나아갈 길"
-  },
-  {
-   "cat": "종합",
-   "title": "Iraq Approves Machinery Import Reforms, Cuts Electricity Tariffs",
-   "url": "https://www.iraq-businessnews.com/2026/12/23/iraq-approves-machinery-import-reforms-cuts-electricity-tariffs/",
-   "date": "2026-12-23",
-   "source": "iraq-businessnews.com",
-   "title_ko": "이라크, 기계류 수입 개혁안 승인 및 전기요금 인하"
-  },
-  {
-   "cat": "종합",
-   "title": "Development Road Foundation Stone Planned for Early 2026",
-   "url": "https://www.iraq-businessnews.com/2026/12/23/development-road-foundation-stone-planned-for-early-2026/",
-   "date": "2026-12-23",
-   "source": "iraq-businessnews.com",
-   "title_ko": "2026년 초 개발 도로 기공식 계획"
-  },
-  {
-   "cat": "종합",
-   "title": "Iraq-Russia Talks Span ICT, Culture and Baghdad Metro Plans",
-   "url": "https://www.iraq-businessnews.com/2026/12/23/iraq-russia-talks-span-ict-culture-and-baghdad-metro-plans/",
-   "date": "2026-12-23",
-   "source": "iraq-businessnews.com",
-   "title_ko": "이라크-러시아 회담, ICT, 문화 및 바그다드 지하철 계획 논의"
-  },
-  {
-   "cat": "종합",
-   "title": "Ship Attacks Resume in Iraqi Waters",
-   "url": "https://www.iraq-businessnews.com/2026/12/23/ship-attacks-resume-in-iraqi-waters/",
-   "date": "2026-12-23",
-   "source": "iraq-businessnews.com",
-   "title_ko": "이라크 해역에서 선박 공격 재개"
-  },
-  {
-   "cat": "종합",
-   "title": "'US strike' in Southern Iraq Kills Iranians",
-   "url": "https://www.iraq-businessnews.com/2026/12/23/us-strike-in-southern-iraq-kills-iranians/",
-   "date": "2026-12-23",
-   "source": "iraq-businessnews.com",
-   "title_ko": "이라크 남부에서 발생한 '미국 공습'으로 이란인 사망"
   },
   {
    "cat": "관세·통관",
@@ -506,36 +498,12 @@
    "title_ko": "압박을 받는 이라크 디나르: 재정 조정 비용과 국내 생산 기회 사이 - 전략 및 정치 연구를 위한 알-라와비트 센터"
   },
   {
-   "cat": "투자·면세",
-   "title": "Shafaq News..KRG spends $1.06B on infrastructure over 34 years",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPS0U1Q3VWbzZLWEYtVmdkM2VOWDVILW5od3Jtd2NjbnA3MGZ4RklTVEpsNUQ1c3JXZjFJS3lHRlJyaEdsQ0lNU1luOXlNczVZczlkdjJxOV9Yb2RaNlFZa1k5RktkS0NMSmhmSkZvWXRBVjNvbXE4TW1iZDVINkUyN2VCUjFEbTg?oc=5",
-   "date": "2026-12-21",
-   "source": "شفق نيوز",
-   "title_ko": "샤파크 뉴스..KRG, 34년 동안 인프라에 10억 6천만 달러 지출"
-  },
-  {
    "cat": "에너지·전력",
    "title": "Iraq eyes Qatari and Omani gas imports through first LNG terminal",
    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOX2h4NmlFOTFDM2o0OVg2azhobWFGcGptaEpFdkl1TUdZVW51NVVESjI0YVdCSlNtY0RvcFA4SFFoRFpCQVlpdnZsOUt2WHdxTVBlbW9EVmcxeGY2dWNLTHZ0Z0RJY3lyZFB0dDc5RXctdlA3ZEhTVkxhUG1OVm9TakdMX21IVE5vVDg4TzFaYjVXOWE2NXdRNXNIS3BOdw?oc=5",
    "date": "2026-12-21",
    "source": "IraqiNews",
    "title_ko": "이라크, 첫 LNG 터미널을 통해 카타르 및 오만산 가스 수입 추진"
-  },
-  {
-   "cat": "관세·통관",
-   "title": "“الكمارك” و”الأمن الوطني” يحبطان محاولة تهريب أجهزة ومستلزمات طبية بعد التلاعب بالتصريح الكمركي",
-   "url": "https://news.google.com/rss/articles/CBMivAJBVV95cUxNN2FyNXJxRVVjRXZvR3UxNEVpT0FQRkV5ZExfTVJaejNpSDI1Q2lYWDVLZ2ZfejZ4cGJ5OUZib0hMUXZvdWJGVUxJd1dFT3ZYMDRmU05PNEZmZTZTZm81NlpFQWJEQkwwb0pnZG04NHNjd2tCWjlnSGN2MlBKbnlyLXhFWDhBYkt0SEQ5QUt0ekdLQ3BXREZiOU9lWVRPRjBrWXM3QV9FRUNYVFZEMGpOc0I2OWY4eUdkRUFRSklNN3Q4UExnM1RpVVFFLW5VWXA3WnQ4ZktaTU1Mb1RURW91UWhaY3YxaUNLUWZSU0xUVVV5bzhJSnJ0eGZTaFZDbXB5T0VvWHBaMVJvRXlMSUlIQTdCajBKeHlyU3VsR1hHODQ3OGpHaTd2WjdzcEFpSGZZNnB3N3RIN3pZOEJL?oc=5",
-   "date": "2026-12-20",
-   "source": "عراق اوبزيرفر",
-   "title_ko": "\"세관\"과 \"국가 안보국\"이 세관 신고서 조작 후 의료 기기 및 용품 밀수 시도를 저지했습니다."
-  },
-  {
-   "cat": "관세·통관",
-   "title": "الكمارك العراقية لرووداو: إجراءات نظام أسيكودا في إقليم كوردستان تبدأ في آب",
-   "url": "https://news.google.com/rss/articles/CBMi7wRBVV95cUxPeUF1YUtTSE9MVm5weVZmQnM1XzJYazFoYXc1Nl9zWHhUZWVudElXMW9lTWNvN0t3R0lPSFBFbE9tX2pGaEp0c0JqOVNTVk9MRjFhUjlJM2N1UWhIQWRubkhSWlJFSDdmS1F6M2N3VnROVWhsMXZhYkN3Q1BUcHlwcy1URktCczduVWw0ckdwWTJHMG9SNHBRZlEwUGFsTWJWYlVEWXVJU1lQN2dTT1VObGNrOTk1THh3akJNWnZvbFRaazRhVHQ2eDByMk82OTZkRURfU0NhbDRDV0tHRUpNZG9UUE9ySjQtVnhDbWlHZ1FWRUhOdTZNLXVtT0RKVW04RVhCTmZMT1Z5ZnVwanNHemxfLUZFUDNwcngzVTRUbXBJR1JwaDVoR2RjZk0za1Q3RjJUb3NRNEhiZnFsWHlFMVJjQ2ZQYWFuSGhBRUhUcXI2OUE2N0hHbk92enhwVTc1T004OFIzbXhseGhkT1gzSlRGQ0s5Y0dMM0pqdElrRzdKRWRsMnhKeHVmOHFyY25iX2JMYmpTUllDbWhDNGFxaEp6T3QtRTRfN1ZIMkxVZ1RKdGZMUmhuVTY3eTkzdUxwbTduckZsa2ttRVlBeGpHbkE1YnEwaTdDa2hQNUcycEdJWEtMN25BbHlLSUpSLXhlYUxUY0s1TGFqVS1sRUZxZkgyd3VOX0dzRFk1SGlkMFI2QWdNNmNiRlJad1gteGxoZkVKcUczNGt0RzVUOE9id3hwM1ZWZVRqaXdjVGdDaXc0R2hSOVBlUkdyMUJwdTlta1JydWh6UzVZV05CaWhiX3diU3N4SEttQjhjYlVEQQ?oc=5",
-   "date": "2026-12-19",
-   "source": "Rudaw",
-   "title_ko": "이라크 세관, 루다우에: 쿠르드스탄 지역의 ASYCUDA 시스템 절차가 8월에 시작됩니다."
   },
   {
    "cat": "관세·통관",
@@ -562,44 +530,20 @@
    "title_ko": "이란, 바스라에 이어 이라크 중부 지역으로의 가스 공급 중단"
   },
   {
-   "cat": "에너지·전력",
-   "title": "Shafaq News..Iranian gas supplies to Iraq halted since December 8, source says",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQaGdkdWI1VmVTZ194YnZiVFFsTFBtVmNjOUdObE5BQXVqR1ZPZy03WnViczZVNi11Qm5wWnRxSFdFX1hScWNrUmhyeGxSYV9leEFMSzVXV0hNb3dHSDZPa0ZfQzJaTDJYcDZjdlRMNE56YmJoTTFoTFlPRk4wQnNyY1k1RkxWQXF0MHBSWTVWc3RoYTM5MjJCTzd3?oc=5",
-   "date": "2026-12-18",
-   "source": "شفق نيوز",
-   "title_ko": "샤파크 뉴스.. 소식통에 따르면 이란의 이라크 가스 공급이 12월 8일부터 중단되었다고 한다."
-  },
-  {
    "cat": "관세·통관",
-   "title": "الجمارك تعلن دخول أحدث أجهزة ترميز الشواصي إلى الخدمة » وكالة الانباء العراقية (واع) | اخبار العراق",
-   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBENjZkc1NUbDRMRHl0cklFa1hMWHY4WDFaRFBVTzdYc2wzajctRWh3TlotY2h3VzR3WVp2X092YldOMmg5RHR4U1FJRXg?oc=5",
-   "date": "2026-12-17",
-   "source": "وكالة الانباء العراقية (واع)",
-   "title_ko": "세관, 최신 차량대번호 인코딩 장비 도입 발표 » 이라크 통신사(INA) | 이라크 뉴스"
-  },
-  {
-   "cat": "관세·통관",
-   "title": "الكمارك العراقية لرووداو: بلغنا مراحل متقدمة مع إقليم كوردستان لتطبيق الأسيكودا",
-   "url": "https://news.google.com/rss/articles/CBMilwVBVV95cUxQZWw0V0FGX2VXM3Eyd21tQWM3ZDdEQ3QtNlZXSHYzOXZHbEZTOXp0MC1uOUp0WUdsX1VDYllfbEhuc3REVXRpSC1BZHNlRzY3WHh4YXcwZ0tDSHA4RUtBUUJvbW5LcVBpb1M4YjMwWnlTVjB3YmpxbFhzX0NmZWxLa1BRdkdGenoybzh5cWtWQWk3aHZXeWVDdHZKR0hrTVpvQXQ4V3RHazZLdEtMQnBfV3lVUTg2RzFjUnhVOTRGcGlfY2JlTkVyaEdKQ1RpREhKM2FmM1VnTjNLdmVEbTRoNUx4RV8tVTJ6dGJEbjJtejYwbkhueW5tNjBVUDBMMzVDT1lUdmNBYWpHQXQwcXVhbjhycXpCVWpSbXlmbFBEcERvdzZjUjRXU1VHM0dRRE5udF9Dand4aUtiWlVRUnpGQ2pYbExTZXBwMzl2NXpNbTJpX2EwVk5SdFdHTzRKNHF4Y2xfUlVxdTByQ0R3VzYyNzQ0WHB5bnl5TGlyR0dhX0k3WldGV01sTUFDaXlIOXdILUhfcm9pNHg5WUM5Y0d2QmhWRTdOZW16ZW9ib3dHRlRSbUxaN2NodmF1VGdzeUJDNTExQWJpcExydk8wSlJjY19qZkE1T2R6LXMxMExxbTdSLU9PaXNaQXJIdUV6bWQwWmZ2WWsxRW9seC1PQ3pRd3A5SUJRNVA0NThzSTlVSGx2dl9raVFZUGtkWHZScmd6WU5FVkhVN3RtUFdXZ3owWEZ6LW52Q3h1MG1hSHBFRXItSnlNNU40aGZsVk9lMUlseWZDSEpLY0lfODdIUFo0bVlNMDl1N1JVNzc5bUV5am9QUTNYMU5wdFgxMEJULUZVSnJSSDBoTlFXcVItS2RyaFc1NUVycFk?oc=5",
+   "title": "الكمارك العراقية تباشر بتنفيذ قرار تصفير الرسوم الكمركية",
+   "url": "https://news.google.com/rss/articles/CBMi-gNBVV95cUxNbnVKYk4tT1RmazFSVHBlWkg0d01rMjA3d2tuLXFJeXNLODNkcnVEb3NIc0o2MXlCU210VG1uWnEtQ1pjcjNKVElJZ1dpXzNYeVI3MWJxbXduUGhOT3hGTS01QmQwR3o2X2hYRlB4aUgyRzhmWFJVMHBLOTYxS0tXb2FrWXpDcTNTNmtkTXU5M1BxQ3kxODY5WU1aVWVrUGhrdDU4MWp3VGxwZVJQV2xXYW1SQTZjaHduYkhNM2VodnRrTUdNY09VcWZMU3c3S1otbVhvRjBRRWVROWZUT3l5N3NrR2hPcDhzQW1RRS1ESUpybHRsVUJjbnFkSk5ZQWFlbXAybVA3b0M0RWxSYlA4VndUVVFFQ29Vd3d2VnJNa0ZHRmVyX0dyd0tFejNqRzMwTmNtNUIxTlJGVV9pT1poa3ctMU9mUkRMRS12U3ZnSDUwN3hoem9Bcy1jWEZxMGkyVV9Ha2pnbi1FN2FSR1ZHVjZxaFlDM1RxNllKV0F5VnhBcno1aUo5SWNLMXNpc1NiMjJXaHNjUDdrZVRXc0dHeDZCc3ZpQ1JQUGZfRDhJZmxCbDdmNTJ5OXdjU3l3M0xucFVjT2x2cVZadUFHQ2Job3lfZ0dmUllTNkpxNjhZSWp2cmFXTUlqa1Z3S1ZIbWZnUjZqUkZnTnk1QQ?oc=5",
    "date": "2026-12-17",
    "source": "Rudaw",
-   "title_ko": "이라크 세관, 루다우에: ASYCUDA 시스템 도입을 위해 쿠르드 자치구와 함께 상당한 진전을 이루었습니다."
-  },
-  {
-   "cat": "경제·환율",
-   "title": "Dollar Slips Slightly Against Iraqi Dinar in Baghdad and Erbil: 5 outlets compared",
-   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPVEdtNWtWS3E5akdfQmMzaVFSV3g2WFVhQkhlV3ROYmp1eTl2aGtVMVA3MzlQNTlWYkhQZEx4Z0xTR3pLcUpVYUtVRGJaOTlRMzZ4bklNU3ZxWnIxRnl2WU1RMm51S1htV1NqV3BvSks5V0hDbWtndG5PQ3d3czBCclB5cXA1RXE0SE1tcEVLNWItX1RhREVHaFgxQjk1QlVTd1NMVmdwVWQzeGpScWljMWZOUE42OUszX2VjcWstS1luMDZ5VnRtTm5SMW1LMGFPd3c?oc=5",
-   "date": "2026-12-16",
-   "source": "NewsCord",
-   "title_ko": "바그다드와 에르빌에서 이라크 디나르 대비 달러 가치 소폭 하락: 5개 환전소 비교"
+   "title_ko": "이라크 세관이 관세 면제 조치 시행에 착수하다"
   },
   {
    "cat": "관세·통관",
-   "title": "منع دخول أكثر من 52 طناً من الدجاج المخالف للمواصفات العراقية عبر منفذ الوليد#",
-   "url": "https://news.google.com/rss/articles/CBMixAJBVV95cUxPOFV2czYyRVVsTTVlWUd6WTg4Qm5RU2VNQ2JncXdQZHZMaTYxTWpacU9XUmFMOU5mTnUtelJlQVZ3a1cxdW9oRnh4VTdXcE9mMXVpMURnbW13cmlqRW1GSTdGOHktQjlEVnpvY0NVMUVJU3A0SDY0TXh3SGNrRC1SSWwzY3JmMS1NOHhKY1BYU2RMSVh5ZTIyQ1NSY0dkbkJVamMzd0NNRy1sS0pPejdBbmVyckJ4NHRyNVR4MGFOa2g5YUFhaFppLWhONEd5MHhsOUhTZE0yZFU3ZEExTFNYcWlMWnVNZENpTDV2WkxCQ2RROGNmNGNrcHRnUmwwWWlna0d2WkFEdzNSa01IdWVxTl80eTlxVVZlUFBUODJmMk4wZENleV85TnFyY05kTW9aODVhVmlpX0ZUUDVzaXRVTTI5TmI?oc=5",
-   "date": "2026-12-15",
-   "source": "عراق اوبزيرفر",
-   "title_ko": "이라크 표준에 부합하지 않는 닭고기 52톤 이상이 알왈리드 국경 검문소를 통해 반입되는 것을 차단했습니다.#"
+   "title": "Kurdistan Region’s customs revenues could double under ASYCUDA: Iraqi official",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNb0FCbXphOUZWZEpiYjJIV3hCWTZGWTAzOW13UUIzeThMNzgwNGwyWFBXYi05amlJSGV5UFhKY21pd1ZHdVI5UEV3dktvVHVPTUpvTEptTmdyblh0blBqbUxqVFZKX3k4dmxmSjhKemRfZDdYLTkxeVlLVjNVNGJkRnFySTN3aFF5TkV0M3FWaDY5Zm9ZdVVFRlFkRzk0WmhxZVdzbFY0YldlUmc1cjVLbnRBMktZaF9kZlBZVXEtc1lTOS1kTkhfRHpHeWdrUEVO?oc=5",
+   "date": "2026-12-16",
+   "source": "Rudaw",
+   "title_ko": "쿠르드스탄 지역의 세관 수입, ASYCUDA 도입으로 2배 증가 가능: 이라크 정부 관계자"
   },
   {
    "cat": "경제·환율",
@@ -626,6 +570,14 @@
    "title_ko": "이라크 총리, 철수 시한이 다가옴에 따라 이란이 지원하는 민병대에 경고"
   },
   {
+   "cat": "자재·건설",
+   "title": "India Steel Sector Margins Expected To Improve In Second Half FY2027",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQUzlFeFVsbHV6LXY5b0h1THpjeTdwUFF5WTBPaWNrYTlMMlpyNnFwWkxkSW1pMUhiT3FfZTI2X2p4YW5peXgxZ2pJZDVQZnhtalBRdmdpX2FkcGwtcnpvSHdwalBmZFNidVYxSjFkZDNFaWVYMTZENm1kVlJJRm9zNEdBd2F4NUItWUNnRGQxYkNFX1g1cDY5OG9welN6Zms?oc=5",
+   "date": "2026-12-14",
+   "source": "Mena FN",
+   "title_ko": "인도 철강 부문 이익률, 2027회계연도 하반기에 개선될 것으로 예상"
+  },
+  {
    "cat": "에너지·전력",
    "title": "Why Iraq still needs Iranian gas despite turning to Turkey for power",
    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE00dUtSamF5NGNGNEt6X0NDZmgxNzE0RzFJN1R2R2ZsQTBBeWZmbDZlX2xYV005eG1nSloyV2M3MFhKdklFbms0Q1c0cVplYU5nb2c?oc=5",
@@ -640,6 +592,14 @@
    "date": "2026-12-12",
    "source": "Rudaw",
    "title_ko": "이라크 재무장관, 쿠르드 자치정부 관세 제안 제출 및 세수 50% 분배 메커니즘 개요 제시"
+  },
+  {
+   "cat": "관세·통관",
+   "title": "الكمارك تحبط محاولة تهريب كميات كبيرة من الأدوية عبر مطار بغداد الدولي » وكالة الانباء العراقية (واع) | اخبار العراق",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1YVC00ZFZ0MEpkLW9GQ1RlTWVKY2FHVXh5UUNWbF9rQWhOSkowQWg5YUhtV3JWc1Etd3JFZ0I4dE9FaUdJMTVYcGZkZXQ?oc=5",
+   "date": "2026-12-12",
+   "source": "وكالة الانباء العراقية (واع)",
+   "title_ko": "세관, 바그다드 국제공항을 통한 대량 의약품 밀수 시도 적발 » 이라크 통신(INA) | 이라크 뉴스"
   },
   {
    "cat": "자재·건설",
@@ -674,12 +634,12 @@
    "title_ko": "이라크, 에너지 공급원 다변화에 따라 터키로부터 600MW의 전력 공급받아"
   },
   {
-   "cat": "경제·환율",
-   "title": "Iraqi dinar slides amid rumors of official rate change",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPZVVkZmozcnY2djJTUzVaeWlJVGtJa3RQQTNQaFhzZnZNN3dBR1NEekhMZmRaSVA2dG9xSDdvZ2FhMGJQU3dIMlp3MVZkZDRwbl9QcmNCZG9kY2Flem1KUUxkTnZ1ampvWEp0UEpNMlN3dGx5WUplQTNEY3RxNWNvNEwxS01hNU9iSkhETWt4Q01heHNKTXRvS0dFTzk3d1dIN0FCUzdockxjQ0RR?oc=5",
+   "cat": "관세·통관",
+   "title": "Erbil-Baghdad signs agreement for ASYCUDA system implementation",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNS09wQXFHNkEwSHlraU91TjhkUV81LTlFdXdOVGFOMHhLVXlVak5mX2ZTeG1YVnNIS2FYWXNSeVlXXzZPMUMyTVlDQi05R21XUEx0UDdMZkVHTEROdm9aZTJyZG5yMmxQeTFXLXlPeWx1TVNLb202MFFVWWowd1luQVQyaExMa21jcDVraGZheWc2U0NBQjA3ejNBRFkyRHRDOElfVVdJdGF2OGl5ZEpJY1d0V1hxVWczZVVlaTlCaw?oc=5",
    "date": "2026-12-11",
    "source": "Rudaw",
-   "title_ko": "공식 환율 변경 소문에 이라크 디나르 가치 하락"
+   "title_ko": "에르빌-바그다드, ASYCUDA 시스템 도입을 위한 협약 체결"
   },
   {
    "cat": "경제·환율",
@@ -696,6 +656,14 @@
    "date": "2026-12-11",
    "source": "وكالة الانباء العراقية (واع)",
    "title_ko": "총리, 전국적인 전략적 개발 프로젝트 이행에 있어 민간 부문의 역할 강조"
+  },
+  {
+   "cat": "자재·건설",
+   "title": "SMM Steel | Iraq border reopening and weak domestic prices to support a gradual recovery in Iran's overland exports",
+   "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPUzFqay04NkRhakNxSVhvWGlaR0U5cU9adFVRa3BpUk44eEV5cVJTUnVTeWxrYWhXNHVxOE13MW9MbTkyQmEwak9XeXduVXpGY3p4eEJjNlBGZENLZV95N3lRTWJKMk5GN0pyNFlMZWdQRUVkTUlxUUhNZXE5YmlfUHNXbFByQzNOWDl5NzFORHhCNHA4a19TenlnYXh1TDEzS3FtR3YxRnl3Zm5oU2hISDc1OFI2RExnYXpCX2kzUFd3Wnl2T0d6bmZhM2ZiUldvdU92alZIT2hoVmNEMmRjV0hpdjVXOVkyWjlCYjAzQ0dlWHJHYVlqNVBsZVBvRmVILTJpVW02bTFid0JZOFNBR29RaWZLUQ?oc=5",
+   "date": "2026-12-11",
+   "source": "Shanghai Metals Market",
+   "title_ko": "SMM Steel | 이라크 국경 재개방 및 국내 가격 약세로 이란의 육상 수출이 점진적으로 회복될 전망"
   },
   {
    "cat": "자재·건설",
@@ -762,6 +730,14 @@
    "title_ko": "이라크 철강 시장: 과거로의 회귀"
   },
   {
+   "cat": "자재·건설",
+   "title": "Steel Rebar Price Trend, Chart, Index and Forecast 2026",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBwdEczY1ZUY3dpTHJENlNEQ3BlTjB6NE5jNVg5S3QtdF9TRUl0YWdKdE9sUGpDVDdmdnNuNkdlVG1KUWJpVVg1c0RDdzdQdDdDWXMwejN4RTJ0VHVFY0MtWUdWdw?oc=5",
+   "date": "2026-12-08",
+   "source": "IMARC Group",
+   "title_ko": "철근 가격 동향, 차트, 지수 및 2026년 전망"
+  },
+  {
    "cat": "에너지·전력",
    "title": "Iraq begins construction of $2.6 billion Nahr Bin Omar gas development project",
    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPdVprRDdVYy1uV3BpN2RDUUs1MktuV1lSRktNcFdEM1YwRkdYd2QtakpDS0dkVVR0eGNDUFU1MUdyRnJIRGFfUW1OLUpwLUNVMXhaQzBPOW11Y0lrXzgteHJMWjg1Mm41bTh4MlVUZEFkdVJSQ3FTUmZhVlRfOW5HcTlzMW4tRDhUZDMwUXhtellnRGdWXzhtSTZSb2dDVVZ2cFdCdW1vbk40Y3d0dHc?oc=5",
@@ -776,6 +752,14 @@
    "date": "2026-12-06",
    "source": "Kurdistan24",
    "title_ko": "이라크, 쿠르드 지역 공항에서 공식 환율 적용 달러 판매 재개 예정"
+  },
+  {
+   "cat": "경제·환율",
+   "title": "Central Bank of Iraq foreign reserves dip to 108.7 trillion dinars in November 2026",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPMExtLW9MajdTQ01XX292ZDEzZUQ0eHpQTDhJMjVXS0w1VFczZGhmWVhyUThHVHBXZklGMGFhVnZ2MHpKY3ZpcWdOVlJRUldOVmF2NVV5QVhFRU1XZE1kMVRITVR4cllRTTRDekFzMkEtVlI4VzlMN24yUFVreUltQkREeGJxbU4waUlKajBqUVBVdU9DTTBYS1NhdS0weV9hQk1tQW5VNjR5Zw?oc=5",
+   "date": "2026-12-06",
+   "source": "IraqiNews",
+   "title_ko": "이라크 중앙은행의 외환보유액, 2026년 11월 108조 7천억 디나르로 감소"
   },
   {
    "cat": "에너지·전력",
@@ -832,6 +816,14 @@
    "date": "2026-11-30",
    "source": "Gulf News",
    "title_ko": "UAE, AI를 활용해 산업 거래 소요 시간을 5일에서 5분으로 단축"
+  },
+  {
+   "cat": "경제·환율",
+   "title": "Iran’s rial nears 3 million to the US dollar as families struggle to get by",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0tMWJ2LWJibDd2MzdGU2o0QnQ3YVZyUXp2Z1M1WXg4b2FyYWpnd1ZfMXN3VG91ZmxvY2pQZW0zRUpTSkZSYy1TaDA4X21ncVd3anc?oc=5",
+   "date": "2026-11-29",
+   "source": "Iran International",
+   "title_ko": "이란 리알화, 미 달러 대비 300만 리알에 육박하며 가계 생계 위기"
   },
   {
    "cat": "투자·면세",
